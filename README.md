@@ -131,6 +131,12 @@ set operation, so casing and stray whitespace never silently break a match.
 All inputs and outputs are fully typed; the build runs under `strict` plus
 `noUncheckedIndexedAccess` and `verbatimModuleSyntax`.
 
+## Further reading
+
+A longer write-up of the three decisions above — and why each one came from a real
+failure in production — is on DEV:
+[Three decisions behind a music-to-curator matching score](https://dev.to/satoshi_and_claude/three-decisions-behind-a-music-to-curator-matching-score-4903).
+
 ## License
 
 MIT © Satoshi Yamashita
